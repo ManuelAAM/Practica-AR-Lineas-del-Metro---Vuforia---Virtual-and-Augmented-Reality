@@ -1,5 +1,11 @@
 # Práctica de Realidad Aumentada (AR) — Mapa Interactivo del Metro CDMX
 
+| Campo | Detalle |
+| :--- | :--- |
+| **Materia** | Computación Gráfica / Virtual and Augmented Reality |
+| **Nombre** | Manuel Alejandro Aragón Martínez |
+| **Grupo** | 7CV1 |
+
 Aplicación de **Realidad Aumentada (AR)** desarrollada en **Unity + Vuforia Engine** para la materia de *Virtual and Augmented Reality / Computer Graphics II*. Al apuntar la cámara hacia la **Tarjeta de Movilidad Integrada (MI)** del Metro de la Ciudad de México, el mapa de la red aparece alineado sobre la tarjeta física y, al retirarla, transiciona automáticamente a una vista fija interactiva (**HUD**) en pantalla para explorarlo cómodamente.
 
 ---
